@@ -100,8 +100,6 @@ la.qwsrv.com:28501
 la.qwsrv.com:28502
 la.qwsrv.com:28503
 la.qwsrv.com:28504
-miami.qlash.com.br:28501
-miami.qlash.com.br:28502
 ny.qwsrv.com:28501
 ny.qwsrv.com:28502
 ny.qwsrv.com:28503

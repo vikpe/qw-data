@@ -68,7 +68,6 @@
 77.252.11.61:27505
 77.42.23.214:27500
 77.55.194.24:27500
-78.131.12.254:27510
 78.92.203.103:27500
 78.92.239.98:28501
 83.243.73.194:27500
@@ -82,6 +81,7 @@
 85.28.131.207:27500
 85.28.131.207:27501
 85.28.131.207:27505
+86.52.116.148:27500
 89.168.86.177:27500
 94.23.249.185:28501
 94.23.249.185:28502
@@ -169,6 +169,10 @@ nq.karancssag.info:28504
 pg.quake.su:27501
 pieni.napakettu.club:28501
 pieni.napakettu.club:28502
+play.quake1.pl:27500
+play.quake1.pl:27501
+play.quake1.pl:27510
+play.quake1.pl:27520
 quake.se:28501
 quake.se:28502
 quake.se:28503
@@ -188,6 +192,9 @@ quakeworld.tv:28501
 quakeworld.tv:28502
 quakeworld.tv:28503
 quakeworld.tv:28504
+quakewurst.net:27500
+quakewurst.net:27501
+quakewurst.net:27502
 qw.0f.se:28501
 qw.0f.se:28502
 qw.0f.se:28503
