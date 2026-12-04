@@ -68,6 +68,7 @@
 77.252.11.61:27505
 77.42.23.214:27500
 77.55.194.24:27500
+78.131.12.254:27510
 78.92.203.103:27500
 78.92.239.98:28501
 83.243.73.194:27500
@@ -103,18 +104,11 @@ berlin.qwsv.net:27501
 berlin.qwsv.net:27502
 berlin.qwsv.net:27503
 berlin.qwsv.net:27504
-berlin.qwsv.net:27510
-berlin.qwsv.net:27511
-berlin.qwsv.net:27512
-berlin.qwsv.net:27513
-berlin.qwsv.net:27514
 chthack.zone:27500
 copenhagen.qwsv.net:27500
 copenhagen.qwsv.net:27501
 copenhagen.qwsv.net:27502
 copenhagen.qwsv.net:27503
-copenhagen.qwsv.net:27510
-copenhagen.qwsv.net:27511
 cyberdemon.co.uk:28501
 dm6.nl:27500
 dm6.nl:27666
@@ -136,16 +130,11 @@ grid.tronesport.no:27500
 hamburg-old.qwsv.net:27500
 hamburg-old.qwsv.net:27501
 hamburg-old.qwsv.net:27502
-hamburg-old.qwsv.net:27510
-hamburg-old.qwsv.net:27511
 hamburg.qwsv.net:27500
 hamburg.qwsv.net:27501
 hamburg.qwsv.net:27502
-hamburg.qwsv.net:27510
-hamburg.qwsv.net:27511
 hamina.qwsv.net:27500
 hamina.qwsv.net:27501
-hamina.qwsv.net:27510
 ht.nu:27500
 ie.predze.dk:28501
 ie.predze.dk:28502
@@ -156,8 +145,6 @@ lisbon.qlash.com.br:28501
 lisbon.qlash.com.br:28502
 lomma.qwsv.net:27500
 lomma.qwsv.net:27501
-lomma.qwsv.net:27510
-lomma.qwsv.net:27511
 nl.snapcase.net:28503
 nl.snapcase.net:28504
 nl.snapcase.net:28510
@@ -253,4 +240,3 @@ troopers.fi:28002
 troopers.fi:28003
 vilnius.qwsv.net:27500
 vilnius.qwsv.net:27501
-vilnius.qwsv.net:27510
