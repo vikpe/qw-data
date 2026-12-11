@@ -29,9 +29,6 @@
 172.235.175.10:27500
 172.237.100.112:28501
 172.237.100.112:40000
-176.210.100.6:27500
-176.210.100.6:28501
-176.210.100.6:28502
 178.79.135.210:28501
 178.79.135.210:28502
 178.79.135.210:28503
@@ -114,6 +111,7 @@ dm6.uk:28506
 gameservers.1337z.net:28501
 grid.tronesport.no:27500
 ht.nu:27500
+ie.qwsrv.com:28501
 ie.qwsrv.com:28502
 isf-clan.com:27166
 lisbon.qlash.com.br:28501
@@ -154,9 +152,6 @@ quakeworld.tv:28501
 quakeworld.tv:28502
 quakeworld.tv:28503
 quakeworld.tv:28504
-quakewurst.net:27500
-quakewurst.net:27501
-quakewurst.net:27502
 qw.0f.se:28501
 qw.0f.se:28502
 qw.0f.se:28503
