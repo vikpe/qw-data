@@ -157,6 +157,9 @@ quakeworld.tv:28501
 quakeworld.tv:28502
 quakeworld.tv:28503
 quakeworld.tv:28504
+quakewurst.net:27500
+quakewurst.net:27501
+quakewurst.net:27502
 qw.0f.se:28501
 qw.0f.se:28502
 qw.0f.se:28503
@@ -194,11 +197,6 @@ qwtf.net:27500
 qwtf.net:27501
 qwtf.net:27502
 qwtf.net:27503
-spb.quake.su:27500
-spb.quake.su:27501
-spb.quake.su:27502
-spb.quake.su:27503
-spb.quake.su:27504
 suddendeath.nu:28501
 suddendeath.nu:28502
 suddendeath.nu:28503
