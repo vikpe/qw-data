@@ -89,6 +89,7 @@
 95.216.8.8:28504
 98.128.248.148:27501
 98.128.248.148:27502
+chthack.zone:27500
 cyberdemon.co.uk:28501
 dm6.nl:27500
 dm6.nl:27666
@@ -108,6 +109,8 @@ dm6.uk:28506
 gameservers.1337z.net:28501
 grid.tronesport.no:27500
 ht.nu:27500
+ie.predze.dk:28501
+ie.predze.dk:28502
 ie.qwsrv.com:28501
 ie.qwsrv.com:28502
 isf-clan.com:27166

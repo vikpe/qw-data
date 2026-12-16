@@ -15,13 +15,12 @@
 54.94.165.196:28501
 54.94.165.196:30000
 79.182.128.39:27500
+79.182.128.39:27510
 82.25.75.176:27500
 br.quake.world:27500
 br.quake.world:27501
 br2.quake.world:27500
 br2.quake.world:27501
-nordeste.qlash.com.br:28501
-nordeste.qlash.com.br:28502
 osqw.com.br:28500
 qw.qlash.com.br:28501
 qw.qlash.com.br:28502
