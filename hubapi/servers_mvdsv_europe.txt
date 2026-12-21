@@ -5,7 +5,6 @@
 130.162.236.198:28500
 135.125.234.220:27500
 141.105.67.104:28501
-141.105.67.104:28502
 141.105.67.104:28503
 141.105.67.104:28504
 141.105.67.104:28505
@@ -112,8 +111,6 @@ dm6.uk:28506
 gameservers.1337z.net:28501
 grid.tronesport.no:27500
 ht.nu:27500
-ie.predze.dk:28501
-ie.predze.dk:28502
 ie.qwsrv.com:28501
 ie.qwsrv.com:28502
 isf-clan.com:27166
@@ -169,8 +166,6 @@ qw.0f.se:28507
 qw.0f.se:28508
 qw.0f.se:28509
 qw.0f.se:28510
-qw.baal.run:28501
-qw.baal.run:28502
 qw.baseq.fr:28501
 qw.baseq.fr:28502
 qw.baseq.fr:28503
