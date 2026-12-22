@@ -83,9 +83,6 @@ la.qwsrv.com:28501
 la.qwsrv.com:28502
 la.qwsrv.com:28503
 la.qwsrv.com:28504
-ny.qwsrv.com:28501
-ny.qwsrv.com:28502
-ny.qwsrv.com:28503
 paladin.sublevels.net:27500
 pummelator.com:28502
 wa.b1aze.com:28501
