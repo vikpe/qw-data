@@ -20,7 +20,3 @@ br.quake.world:27501
 br2.quake.world:27500
 br2.quake.world:27501
 osqw.com.br:28500
-qw.qlash.com.br:28501
-qw.qlash.com.br:28502
-qw.qlash.com.br:28503
-qw.qlash.com.br:28504

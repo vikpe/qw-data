@@ -60,7 +60,6 @@
 77.252.11.61:27505
 77.55.194.24:27500
 78.131.12.254:27510
-78.92.239.98:28501
 83.243.73.194:27500
 83.243.73.194:27501
 83.243.73.194:27502
@@ -114,8 +113,6 @@ ie.predze.dk:28502
 ie.qwsrv.com:28501
 ie.qwsrv.com:28502
 isf-clan.com:27166
-lisbon.qlash.com.br:28501
-lisbon.qlash.com.br:28502
 nl.snapcase.net:28501
 nl.snapcase.net:28502
 nl.snapcase.net:28503
@@ -187,6 +184,7 @@ qw2.ru:27500
 qw2.ru:27501
 qw2.ru:27502
 qw2.ru:27510
+qw2.ru:27511
 qw2.ru:27512
 qwtf.net:27500
 qwtf.net:27501
