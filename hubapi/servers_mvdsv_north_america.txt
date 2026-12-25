@@ -79,10 +79,6 @@ hawaii.besmella.com:28501
 hawaii.besmella.com:28502
 io.qwsrv.com:28501
 io.qwsrv.com:28502
-la.qwsrv.com:28501
-la.qwsrv.com:28502
-la.qwsrv.com:28503
-la.qwsrv.com:28504
 paladin.sublevels.net:27500
 pummelator.com:28502
 wa.b1aze.com:28501
